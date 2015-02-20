@@ -1,2 +1,2 @@
-# Direct Machine Translation of Chinese
+## Direct MT of Chinese
 ----
