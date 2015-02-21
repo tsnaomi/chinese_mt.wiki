@@ -1,4 +1,4 @@
-# Direct Machine Translation of Chinese
+## Direct Machine Translation of Chinese
 
 ### Segmenter
 
