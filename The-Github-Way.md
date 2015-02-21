@@ -4,7 +4,7 @@ Before you begin coding, first **pull** down the repo from GitHub:
     git pull origin master
 
 ### Committing your files
-Every time you "commit" your files, git saves a version of the project at that time. It's like a pimped-out "save" button. To commit your files, you must first **stage** them. The files that are available for staging and committing are the files that you've worked on since the last commit. (To see what these files are, type ```git status```.) To stage files, do the following:
+Every time you "commit" your files, git saves a version of the project at that time. It's like a pimped-out "save" button. To commit files, you must first **stage** them. The files that are available for staging and committing are the files that you've worked on since the last commit. (To see what these files are, type ```git status```.) To stage files, do the following:
 
     git add <filename1> <filename2> <etc>
 
