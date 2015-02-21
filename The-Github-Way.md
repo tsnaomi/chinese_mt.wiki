@@ -14,7 +14,7 @@ If you want to stage all of the files you've worked on, simply use the ```--all`
 
 To **commit** your changes, proceed accordingly:
 
-    git commit -m "<some informative message about the coding you've done>"
+    git commit -m "<some informative message about the work you're committing>"
 
 
 ### Pushing your files
