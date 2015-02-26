@@ -7,7 +7,7 @@
 
 1. ~~use POS tags to select the best word~~ (TY)
 2. ~~use attributive vs. predicative adjectives to add the copula where needed~~ (C)
-3. if no there's not an adverb entry, look for the word's adjectival counterpart and convert it into an adverb with +*ly*, without hard-coding adverbs (*semi-done*) (TY)
+3. ~~if no there's not an adverb entry, look for the word's adjectival counterpart and convert it into an adverb with +*ly*,~~ without hard-coding adverbs (*semi-done*) (TY)
 
 
 ### Dict lookup/Post-processing
