@@ -19,3 +19,4 @@
 3. inflection of verbs (n-grams) -- gerunds, infinitives (N)
 4. prepositions (n-grams) (N)
 5. verb-initial sentences take gerunds (N)
+6. prioritize CONJ over ADV at sentence boundaries
