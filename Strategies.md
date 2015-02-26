@@ -9,6 +9,11 @@
 2. ~~attributive vs. predicative adjectives to add the copula where needed~~ (C)
 3. if no adverb entry, look for adjectival counterpart and convert to adverb -- but no hard-coding adverbs! SEMI-DONE (TY+)
 
+
+### Dict lookup/Post-processing
+
+4. maybe... maybe try to disambiguate transitive and intransitive verbs
+
 ### Post-processing
 
 (with candidate set)
