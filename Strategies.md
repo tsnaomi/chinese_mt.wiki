@@ -5,24 +5,28 @@
 
 ### Pre-processing/Dict lookup
 
-1. ~~POS-tag to select best word (TY)~~
-2. ~~attributive vs. predicative adjectives to add the copula where needed~~ (C)
-3. if no adverb entry, look for adjectival counterpart and convert to adverb -- but no hard-coding adverbs! SEMI-DONE (TY+)
+1. ~~use POS tags to select the best word~~ (TY)
+2. ~~use attributive vs. predicative adjectives to add the copula where needed~~ (C)
+3. if no there's not an adverb entry, look for the word's adjectival counterpart and convert it into an adverb with +*ly*, without hard-coding adverbs (*semi-done*) (TY)
 
 
 ### Dict lookup/Post-processing
 
-4. maybe... maybe try to disambiguate transitive and intransitive verbs
+4. maybe... try to disambiguate transitive and intransitive verbs
 
 ### Post-processing
 
+(pre candidate set)
+
+0. remove *be*s preceding prepositional phrases (N)
+1. move temporal nouns (NTs) to the end of the sentence (N)
+2. move copula before adverbs (N)
+3. have verb-initial sentences take gerunds (N)
+4. maybe... prioritize CONJ over ADV at sentence boundaries
+
 (with candidate set)
 
-00. remove *be*s preceding prepositional phrases (N)
-0. move temporal nouns (NTs) to the proper place/end of the sentence (N)
-1. move copula before adverbs (N)
-2. determiners for nouns, plurality, case (n-grams) (N)
-3. inflection of verbs (n-grams) -- gerunds, infinitives (N)
-4. prepositions (n-grams) (N)
-5. verb-initial sentences take gerunds (N)
-6. prioritize CONJ over ADV at sentence boundaries
+1. inflect nouns, e.g., plurality, case (**n-grams**) (N)
+2. select accurate determiners (**n-grams**) (N)
+3. inflect verbs, e.g., gerunds, infinitives (**n-grams**) (N)
+4. select best prepositions (**n-grams**) (N)
