@@ -18,6 +18,7 @@
 
 (with candidate set)
 
+00. remove *be*s preceding prepositional phrases (N)
 0. move temporal nouns (NTs) to the proper place/end of the sentence (N)
 1. move copula before adverbs (N)
 2. determiners for nouns, plurality, case (n-grams) (N)
