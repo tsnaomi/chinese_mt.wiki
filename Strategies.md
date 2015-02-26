@@ -7,6 +7,7 @@
 
 1. POS-tag to select best word (TY)
 2. Attributive vs. Predicative adjectives to add the copula where needed (C)
+3. if no adverb entry, look for adjectival counterpart and convert to adverb
 
 ### Post-processing
 
