@@ -18,10 +18,10 @@
 
 (pre candidate set)
 
-0. remove *be*s preceding prepositional phrases (N)
+0. ~~remove *be*s preceding prepositional phrases~~ (N)
 1. move temporal nouns (NTs) to the end of the sentence (N)
-2. move copula before adverbs (N)
-3. have verb-initial sentences take gerunds (N)
+2. ~~move copula before adverbs~~ (N)
+3. ~~have verb-initial sentences take gerunds~~ (*semi-done* -- needs refining) (N)
 4. maybe... prioritize CONJ over ADV at sentence boundaries
 
 (with candidate set)
